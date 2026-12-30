@@ -1,0 +1,18 @@
+{
+  "name": "data-broker-kit",
+  "displayName": "Data Broker Kit",
+  "version": "1.0.0",
+  "description": "Local-first workflow and guided skill for US data-broker opt-outs, credit freezes, CA DROP tracking, and personal security hardening.",
+  "author": {
+    "name": "Ryan Baumann",
+    "url": "https://github.com/ryanbaumann"
+  },
+  "homepage": "https://github.com/ryanbaumann/data-broker-kit",
+  "repository": "https://github.com/ryanbaumann/data-broker-kit",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Walk me through setting up personal data-broker removal safely",
+    "Help me create an isolated opt-out workflow for a parent, spouse, or child",
+    "Show me the account security hardening checklist after taking down broker listings"
+  ]
+}

@@ -1,0 +1,22 @@
+# OpenAI Codex CLI isolation profile for data-broker-kit.
+# Copy into .codex/config.toml or ~/.codex/config.toml.
+#
+# CRITICAL WARNINGS:
+# 1. Legacy `sandbox_mode = "workspace-write"` restricts writes outside the workspace,
+#    but it does NOT block reading same-UID files such as ~/.local/share/data-broker-kit.
+# 2. Omit `sandbox_mode` and `[sandbox_workspace_write]` from all loaded configs and CLI flags.
+#    If `sandbox_mode` is set anywhere, Codex ignores `default_permissions` and falls back
+#    to the legacy sandbox.
+# 3. Depending on your Codex CLI build, the deny value may be `"deny"` or `"none"`.
+#    Check active rules with `/debug-config` (or `/status`) and run
+#    `host-configs/verify-isolation.md` to confirm real OS read denial.
+
+default_permissions = "data_broker_kit_isolated"
+
+[permissions.data_broker_kit_isolated]
+description = "Workspace-scoped profile denying data-broker-kit vault reads and writes"
+extends = ":workspace"
+
+# Edit the path below if you use Windows (%LOCALAPPDATA%\data-broker-kit) or a custom DATA_BROKER_KIT_HOME.
+[permissions.data_broker_kit_isolated.filesystem]
+"~/.local/share/data-broker-kit" = "deny"

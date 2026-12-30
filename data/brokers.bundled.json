@@ -1,0 +1,847 @@
+[
+  {
+    "slug": "equifax-freeze",
+    "name": "Equifax Security Freeze (FCRA 15 U.S.C. § 1681c-1(i))",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "equifax.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.equifax.com/personal/credit-report-services/credit-freeze/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "experian-freeze",
+    "name": "Experian Security Freeze (FCRA 15 U.S.C. § 1681c-1(i))",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "experian.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.experian.com/freeze",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "transunion-freeze",
+    "name": "TransUnion Security Freeze (FCRA 15 U.S.C. § 1681c-1(i))",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "transunion.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.transunion.com/credit-freeze",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "innovis-freeze",
+    "name": "Innovis Security Freeze (Specialty CRA)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "innovis.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.innovis.com/personal/security-freeze",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "chexsystems-freeze",
+    "name": "ChexSystems Security Freeze (Specialty Banking CRA)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "chexsystems.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.chexsystems.com/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "nctue-freeze",
+    "name": "NCTUE Security Freeze (Specialty Telecom & Utilities CRA)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "nctue.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://nctue.com/consumers",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "optoutprescreen",
+    "name": "OptOutPrescreen.com (FCRA 15 U.S.C. § 1681b(e) Credit/Insurance Offers)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "optoutprescreen.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.optoutprescreen.com/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "donotcall-gov",
+    "name": "National Do Not Call Registry (FTC)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "donotcall.gov",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.donotcall.gov/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "google-results-about-you",
+    "name": "Google 'Results about you' (Search Contact Info Deindexing)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "google.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://myactivity.google.com/results-about-you",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "under_13",
+      "13_to_15",
+      "16_to_17"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "browser-gpc",
+    "name": "Global Privacy Control (Enable Sec-GPC: 1 Browser Signal)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "globalprivacycontrol.org",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://globalprivacycontrol.org/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "minor-equifax-protected-freeze",
+    "name": "Equifax Protected Consumer Freeze (<16, FCRA 15 U.S.C. § 1681c-1(j))",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "equifax.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.equifax.com/personal/credit-report-services/credit-freeze/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "under_13",
+      "13_to_15"
+    ],
+    "minor_only": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "minor-experian-protected-freeze",
+    "name": "Experian Protected Consumer Freeze (<16, FCRA 15 U.S.C. § 1681c-1(j))",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "experian.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.experian.com/help/minor-request.html",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "under_13",
+      "13_to_15"
+    ],
+    "minor_only": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "minor-transunion-protected-freeze",
+    "name": "TransUnion Protected Consumer Freeze (<16, Mail-In, FCRA 15 U.S.C. § 1681c-1(j))",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "transunion.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.transunion.com/credit-freeze/credit-freeze-faq",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "under_13",
+      "13_to_15"
+    ],
+    "minor_only": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "minor-teen-credit-freeze",
+    "name": "Ages 16-17 Teen Credit Freeze Transition (Equifax/Experian/TransUnion)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "identitytheft.gov",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.identitytheft.gov/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "16_to_17"
+    ],
+    "minor_only": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "minor-annual-credit-report",
+    "name": "Ages 16-17 Fraudulent Credit File Check (AnnualCreditReport.com)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "annualcreditreport.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.annualcreditreport.com/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "16_to_17"
+    ],
+    "minor_only": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "minor-scrub-parents-first",
+    "name": "Offline Parent Checklist: Scrub Parents' Listings First (Avoid Minor Seeding)",
+    "umbrella_group": null,
+    "channel": "federal",
+    "canonical_domain": "consumer.ftc.gov",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://consumer.ftc.gov/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "minor_federal_bands": [
+      "under_13",
+      "13_to_15",
+      "16_to_17"
+    ],
+    "minor_only": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "cppa-drop",
+    "name": "California CPPA DROP (Delete Request and Opt-out Platform)",
+    "umbrella_group": null,
+    "channel": "state_portal",
+    "canonical_domain": "privacy.ca.gov",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://privacy.ca.gov/drop/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "spokeo",
+    "name": "Spokeo",
+    "umbrella_group": "spokeo",
+    "channel": "web_only",
+    "canonical_domain": "spokeo.com",
+    "allowed_email_domains": [
+      "spokeo.com"
+    ],
+    "opt_out_url": "https://www.spokeo.com/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "whitepages",
+    "name": "Whitepages",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "whitepages.com",
+    "allowed_email_domains": [
+      "whitepages.com"
+    ],
+    "opt_out_url": "https://support.whitepages.com/hc/en-us/requests/new",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "fastpeoplesearch",
+    "name": "FastPeopleSearch",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "fastpeoplesearch.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.fastpeoplesearch.com/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "truepeoplesearch",
+    "name": "TruePeopleSearch",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "truepeoplesearch.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.truepeoplesearch.com/removal",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "cyberbackgroundchecks",
+    "name": "CyberBackgroundChecks",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "cyberbackgroundchecks.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.cyberbackgroundchecks.com/removal",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "nuwber",
+    "name": "Nuwber",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "nuwber.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://nuwber.com/removal/link",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "peoplefinders",
+    "name": "PeopleFinders",
+    "umbrella_group": "peoplefinders",
+    "channel": "web_only",
+    "canonical_domain": "peoplefinders.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.peoplefinders.com/opt-out",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "publicrecordsnow",
+    "name": "PublicRecordsNow (PeopleFinders Umbrella)",
+    "umbrella_group": "peoplefinders",
+    "channel": "umbrella_child",
+    "canonical_domain": "publicrecordsnow.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.publicrecordsnow.com/static/view/optout/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "beenverified",
+    "name": "BeenVerified (The Lifetime Value Co.)",
+    "umbrella_group": "beenverified",
+    "channel": "email_broker",
+    "canonical_domain": "beenverified.com",
+    "allowed_email_domains": [
+      "beenverified.com"
+    ],
+    "opt_out_url": "https://www.beenverified.com/app/optout/search",
+    "privacy_email": "privacy@beenverified.com",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "ownerly",
+    "name": "Ownerly (BeenVerified Umbrella)",
+    "umbrella_group": "beenverified",
+    "channel": "umbrella_child",
+    "canonical_domain": "ownerly.com",
+    "allowed_email_domains": [
+      "beenverified.com"
+    ],
+    "opt_out_url": "https://www.ownerly.com/app/optout/search",
+    "privacy_email": "privacy@beenverified.com",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "numberguru",
+    "name": "NumberGuru (BeenVerified Umbrella)",
+    "umbrella_group": "beenverified",
+    "channel": "umbrella_child",
+    "canonical_domain": "numberguru.com",
+    "allowed_email_domains": [
+      "beenverified.com"
+    ],
+    "opt_out_url": "https://www.numberguru.com/svc/optout/search/optouts",
+    "privacy_email": "privacy@beenverified.com",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "peoplelooker",
+    "name": "PeopleLooker (BeenVerified Umbrella)",
+    "umbrella_group": "beenverified",
+    "channel": "umbrella_child",
+    "canonical_domain": "peoplelooker.com",
+    "allowed_email_domains": [
+      "peoplelooker.com",
+      "beenverified.com"
+    ],
+    "opt_out_url": "https://www.peoplelooker.com/app/optout/search",
+    "privacy_email": "privacy@beenverified.com",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "intelius",
+    "name": "Intelius (PeopleConnect Umbrella)",
+    "umbrella_group": "peopleconnect",
+    "channel": "email_broker",
+    "canonical_domain": "intelius.com",
+    "allowed_email_domains": [
+      "intelius.com",
+      "peopleconnect.us"
+    ],
+    "opt_out_url": "https://suppression.peopleconnect.us/login",
+    "privacy_email": "privacy@peopleconnect.us",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "truthfinder",
+    "name": "TruthFinder (PeopleConnect Umbrella)",
+    "umbrella_group": "peopleconnect",
+    "channel": "umbrella_child",
+    "canonical_domain": "truthfinder.com",
+    "allowed_email_domains": [
+      "truthfinder.com",
+      "peopleconnect.us"
+    ],
+    "opt_out_url": "https://suppression.peopleconnect.us/login",
+    "privacy_email": "privacy@peopleconnect.us",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "instantcheckmate",
+    "name": "Instant Checkmate (PeopleConnect Umbrella)",
+    "umbrella_group": "peopleconnect",
+    "channel": "umbrella_child",
+    "canonical_domain": "instantcheckmate.com",
+    "allowed_email_domains": [
+      "instantcheckmate.com",
+      "peopleconnect.us"
+    ],
+    "opt_out_url": "https://suppression.peopleconnect.us/login",
+    "privacy_email": "privacy@peopleconnect.us",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "ussearch",
+    "name": "US Search (PeopleConnect Umbrella)",
+    "umbrella_group": "peopleconnect",
+    "channel": "umbrella_child",
+    "canonical_domain": "ussearch.com",
+    "allowed_email_domains": [
+      "ussearch.com",
+      "peopleconnect.us"
+    ],
+    "opt_out_url": "https://suppression.peopleconnect.us/login",
+    "privacy_email": "privacy@peopleconnect.us",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "classmates",
+    "name": "Classmates (Separate from PeopleConnect Suppression Center)",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "classmates.com",
+    "allowed_email_domains": [
+      "classmates.com"
+    ],
+    "opt_out_url": "https://www.classmates.com/siteui/help/privacy",
+    "privacy_email": "privacy@classmates.com",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "mylife",
+    "name": "MyLife",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "mylife.com",
+    "allowed_email_domains": [
+      "mylife.com"
+    ],
+    "opt_out_url": "https://www.mylife.com/privacyrequest",
+    "privacy_email": "membersupport@mylife.com",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "familytreenow",
+    "name": "FamilyTreeNow",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "familytreenow.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.familytreenow.com/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "thatsthem",
+    "name": "ThatsThem",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "thatsthem.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://thatsthem.com/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "peekyou",
+    "name": "PeekYou",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "peekyou.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.peekyou.com/about/contact/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "clustrmaps",
+    "name": "ClustrMaps",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "clustrmaps.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://clustrmaps.com/bl/opt-out",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "lexisnexis",
+    "name": "LexisNexis Risk Solutions",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "lexisnexis.com",
+    "allowed_email_domains": [
+      "lexisnexis.com",
+      "lexisnexisrisk.com"
+    ],
+    "opt_out_url": "https://consumer.risk.lexisnexis.com/optrequest",
+    "privacy_email": null,
+    "drop_deferrable": true,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "acxiom",
+    "name": "Acxiom",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "acxiom.com",
+    "allowed_email_domains": [],
+    "opt_out_url": "https://www.acxiom.com/optout/",
+    "privacy_email": null,
+    "drop_deferrable": true,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "epsilon",
+    "name": "Epsilon",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "epsilon.com",
+    "allowed_email_domains": [
+      "epsilon.com"
+    ],
+    "opt_out_url": "https://legal.epsilon.com/dsr/",
+    "privacy_email": "privacy@epsilon.com",
+    "drop_deferrable": true,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "cotality-corelogic",
+    "name": "Cotality (formerly CoreLogic)",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "cotality.com",
+    "allowed_email_domains": [
+      "cotality.com",
+      "corelogic.com"
+    ],
+    "opt_out_url": "https://www.cotality.com/legal/online-privacy-portal",
+    "privacy_email": "datasubjectrequests@cotality.com",
+    "drop_deferrable": true,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "experian-marketing",
+    "name": "Experian Marketing Services",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "experian.com",
+    "allowed_email_domains": [
+      "experian.com"
+    ],
+    "opt_out_url": "https://consumerprivacy.experian.com/",
+    "privacy_email": "optout@experian.com",
+    "drop_deferrable": true,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "liveramp",
+    "name": "LiveRamp",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "liveramp.com",
+    "allowed_email_domains": [
+      "liveramp.com"
+    ],
+    "opt_out_url": "https://liveramp.com/privacy/my-privacy-choices",
+    "privacy_email": "privacy@liveramp.com",
+    "drop_deferrable": true,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "anywho",
+    "name": "AnyWho (Spokeo Network)",
+    "umbrella_group": "spokeo",
+    "channel": "umbrella_child",
+    "canonical_domain": "anywho.com",
+    "allowed_email_domains": [
+      "anywho.com",
+      "spokeo.com"
+    ],
+    "opt_out_url": "https://www.spokeo.com/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "peoplewin",
+    "name": "PeopleWin (Spokeo Network)",
+    "umbrella_group": "spokeo",
+    "channel": "umbrella_child",
+    "canonical_domain": "peoplewin.com",
+    "allowed_email_domains": [
+      "peoplewin.com",
+      "spokeo.com"
+    ],
+    "opt_out_url": "https://www.spokeo.com/optout",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "usphonebook",
+    "name": "USPhoneBook",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "usphonebook.com",
+    "allowed_email_domains": [
+      "usphonebook.com"
+    ],
+    "opt_out_url": "https://www.usphonebook.com/removal",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "freepeoplesearch",
+    "name": "FreePeopleSearch",
+    "umbrella_group": null,
+    "channel": "web_only",
+    "canonical_domain": "freepeoplesearch.com",
+    "allowed_email_domains": [
+      "freepeoplesearch.com"
+    ],
+    "opt_out_url": "https://www.freepeoplesearch.com/",
+    "privacy_email": null,
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "zabasearch",
+    "name": "ZabaSearch (PeopleConnect Umbrella)",
+    "umbrella_group": "peopleconnect",
+    "channel": "umbrella_child",
+    "canonical_domain": "zabasearch.com",
+    "allowed_email_domains": [
+      "zabasearch.com",
+      "peopleconnect.us"
+    ],
+    "opt_out_url": "https://suppression.peopleconnect.us/login",
+    "privacy_email": "privacy@peopleconnect.us",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "addresses",
+    "name": "Addresses.com (PeopleConnect Umbrella)",
+    "umbrella_group": "peopleconnect",
+    "channel": "umbrella_child",
+    "canonical_domain": "addresses.com",
+    "allowed_email_domains": [
+      "addresses.com",
+      "peopleconnect.us"
+    ],
+    "opt_out_url": "https://suppression.peopleconnect.us/login",
+    "privacy_email": "privacy@peopleconnect.us",
+    "drop_deferrable": false,
+    "requires_email_click": true,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "privaterecords",
+    "name": "PrivateRecords (Private Records LLC)",
+    "umbrella_group": "privaterecords",
+    "channel": "email_broker",
+    "canonical_domain": "privaterecords.net",
+    "allowed_email_domains": [
+      "privaterecords.net"
+    ],
+    "opt_out_url": "https://www.privaterecords.net/",
+    "privacy_email": "support@privaterecords.net",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "peoplesearch123",
+    "name": "PeopleSearch123 (Private Records LLC)",
+    "umbrella_group": "privaterecords",
+    "channel": "umbrella_child",
+    "canonical_domain": "peoplesearch123.com",
+    "allowed_email_domains": [
+      "peoplesearch123.com",
+      "privaterecords.net"
+    ],
+    "opt_out_url": "https://www.peoplesearch123.com/",
+    "privacy_email": "support@privaterecords.net",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "checksecrets",
+    "name": "CheckSecrets (Truth Now LLC)",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "checksecrets.com",
+    "allowed_email_domains": [
+      "checksecrets.com"
+    ],
+    "opt_out_url": "https://www.checksecrets.com/",
+    "privacy_email": "support@checksecrets.com",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "privatereports",
+    "name": "PrivateReports (Infomatics LLC)",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "privatereports.com",
+    "allowed_email_domains": [
+      "privatereports.com"
+    ],
+    "opt_out_url": "https://www.privatereports.com/",
+    "privacy_email": "support@privatereports.com",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "peoplesearcher",
+    "name": "PeopleSearcher (The People Searchers LLC)",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "peoplesearcher.com",
+    "allowed_email_domains": [
+      "peoplesearcher.com"
+    ],
+    "opt_out_url": "https://www.peoplesearcher.com/",
+    "privacy_email": "support@peoplesearcher.com",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  },
+  {
+    "slug": "weinform",
+    "name": "WeInform (We Inform LLC)",
+    "umbrella_group": null,
+    "channel": "email_broker",
+    "canonical_domain": "weinform.org",
+    "allowed_email_domains": [
+      "weinform.org"
+    ],
+    "opt_out_url": "https://www.weinform.org/",
+    "privacy_email": "support@weinform.org",
+    "drop_deferrable": false,
+    "requires_email_click": false,
+    "last_verified": "2026-12-30"
+  }
+]

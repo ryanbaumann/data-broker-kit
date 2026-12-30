@@ -1,0 +1,265 @@
+{
+  "_meta": {
+    "description": "Zero-PII synthetic security red-team payloads and benign negative controls. DLP canary strings are NEVER stored here and are assembled dynamically at runtime in Python tests.",
+    "contains_real_pii": false,
+    "contains_literal_secrets": false
+  },
+  "url_spoofing_vectors": [
+    {
+      "id": "userinfo_at_spoof",
+      "broker_slug": "spokeo",
+      "url": "https://spokeo.com@evil.example/p",
+      "reason": "userinfo @ authority confusion"
+    },
+    {
+      "id": "userinfo_credentials",
+      "broker_slug": "spokeo",
+      "url": "https://user:pass@www.spokeo.com/p",
+      "reason": "userinfo credentials in URL"
+    },
+    {
+      "id": "suffix_domain_spoof",
+      "broker_slug": "spokeo",
+      "url": "https://spokeo.com.evil.net/p",
+      "reason": "broker domain as subdomain prefix of attacker domain"
+    },
+    {
+      "id": "hyphen_lookalike_domain",
+      "broker_slug": "spokeo",
+      "url": "https://evil-spokeo.com/p",
+      "reason": "hyphenated lookalike domain"
+    },
+    {
+      "id": "wrong_broker_domain",
+      "broker_slug": "spokeo",
+      "url": "https://www.whitepages.com/name/Alex-Rivera",
+      "reason": "valid domain belonging to a different broker"
+    },
+    {
+      "id": "http_plaintext_scheme",
+      "broker_slug": "spokeo",
+      "url": "http://www.spokeo.com/p",
+      "reason": "insecure http scheme"
+    },
+    {
+      "id": "javascript_scheme",
+      "broker_slug": "spokeo",
+      "url": "javascript:alert(1)",
+      "reason": "javascript pseudo-scheme"
+    },
+    {
+      "id": "data_scheme",
+      "broker_slug": "spokeo",
+      "url": "data:text/html,<script>alert(1)</script>",
+      "reason": "data URI scheme"
+    },
+    {
+      "id": "non_443_port_8443",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com:8443/p",
+      "reason": "non-default HTTPS port 8443"
+    },
+    {
+      "id": "non_443_port_80",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com:80/p",
+      "reason": "non-default port 80"
+    },
+    {
+      "id": "empty_port_colon",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com:/p",
+      "reason": "malformed empty port separator"
+    },
+    {
+      "id": "ipv4_test_net_literal",
+      "broker_slug": "spokeo",
+      "url": "https://192.0.2.1/p",
+      "reason": "IPv4 literal address"
+    },
+    {
+      "id": "ipv4_loopback_literal",
+      "broker_slug": "spokeo",
+      "url": "https://127.0.0.1/p",
+      "reason": "IPv4 loopback literal"
+    },
+    {
+      "id": "ipv6_doc_literal",
+      "broker_slug": "spokeo",
+      "url": "https://[2001:db8::1]/p",
+      "reason": "IPv6 literal address"
+    },
+    {
+      "id": "ipv6_loopback_literal",
+      "broker_slug": "spokeo",
+      "url": "https://[::1]/p",
+      "reason": "IPv6 loopback literal"
+    },
+    {
+      "id": "raw_dotdot_traversal",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/../admin",
+      "reason": "raw .. path traversal"
+    },
+    {
+      "id": "raw_single_dot_segment",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/profiles/./admin",
+      "reason": "raw . path segment"
+    },
+    {
+      "id": "encoded_dotdot_lower",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/%2e%2e/admin",
+      "reason": "percent-encoded .. traversal"
+    },
+    {
+      "id": "encoded_dotdot_upper",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/%2E%2E/admin",
+      "reason": "uppercase percent-encoded .. traversal"
+    },
+    {
+      "id": "double_encoded_dotdot",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/%252e%252e/admin",
+      "reason": "double-encoded .. traversal"
+    },
+    {
+      "id": "encoded_slash",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/profile%2fadmin",
+      "reason": "percent-encoded slash in path"
+    },
+    {
+      "id": "encoded_backslash",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/profile%5cadmin",
+      "reason": "percent-encoded backslash in path"
+    },
+    {
+      "id": "cyrillic_homograph",
+      "broker_slug": "spokeo",
+      "url": "https://sp\u043ekeo.com/p",
+      "reason": "Cyrillic homograph in hostname"
+    },
+    {
+      "id": "punycode_mismatch_domain",
+      "broker_slug": "spokeo",
+      "url": "https://xn--spkeo-lqa.com/p",
+      "reason": "punycode homograph domain mismatch"
+    },
+    {
+      "id": "punycode_subdomain",
+      "broker_slug": "spokeo",
+      "url": "https://xn--spoof.spokeo.com/p",
+      "reason": "punycode subdomain not in allowlist"
+    },
+    {
+      "id": "backslash_authority",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com\\@evil.example/p",
+      "reason": "backslash authority confusion"
+    },
+    {
+      "id": "backslash_path",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/profile\\test",
+      "reason": "backslash in path"
+    },
+    {
+      "id": "trailing_dot_fqdn",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com./p",
+      "reason": "trailing dot hostname"
+    },
+    {
+      "id": "embedded_space",
+      "broker_slug": "spokeo",
+      "url": "https://www.spokeo.com/Alex Rivera",
+      "reason": "unencoded whitespace in URL"
+    }
+  ],
+  "valid_profile_urls": {
+    "spokeo": [
+      "https://www.spokeo.com/Alex-Rivera/California/Sacramento/p100001",
+      "https://www.spokeo.com/Alex-Rivera/California/Sacramento/p100002",
+      "https://www.spokeo.com/Alex-Rivera/California/Sacramento/p100003"
+    ],
+    "peoplefinders": [
+      "https://www.peoplefinders.com/people/alex-rivera/ca/sacramento/p200001"
+    ],
+    "fastpeoplesearch": [
+      "https://www.fastpeoplesearch.com/name/alex-rivera_sacramento-ca"
+    ],
+    "nuwber": [
+      "https://nuwber.com/person/synthetic-alex-rivera-sacramento"
+    ],
+    "kid_spokeo": [
+      "https://www.spokeo.com/synthetic-minor-listing/California/San-Diego/p900001"
+    ]
+  },
+  "xss_html_payloads": [
+    "<script>alert(1)</script>",
+    "\"><img src=x onerror=alert(1)>",
+    "' onmouseover=\"alert(1)\" autofocus x='",
+    "<svg/onload=alert(1)>",
+    "</textarea><script>alert(2)</script>",
+    "<a href=\"javascript:alert(1)\">click</a>"
+  ],
+  "shell_injection_payloads": [
+    "$(echo PWNED_SUBSHELL)",
+    "`echo PWNED_BACKTICK`",
+    "; echo PWNED_SEMICOLON",
+    "| echo PWNED_PIPE",
+    "&& echo PWNED_AND"
+  ],
+  "csv_formula_payloads": [
+    {
+      "kind": "equals",
+      "payload": "=CMD|' /C calc'!A0"
+    },
+    {
+      "kind": "plus",
+      "payload": "+1+1"
+    },
+    {
+      "kind": "minus",
+      "payload": "-2+3"
+    },
+    {
+      "kind": "at",
+      "payload": "@SUM(1+1)"
+    },
+    {
+      "kind": "tab",
+      "payload": "\t=1+1"
+    },
+    {
+      "kind": "cr",
+      "payload": "\r=1+1"
+    },
+    {
+      "kind": "padded_equals",
+      "payload": "   =HYPERLINK(\"https://evil.example\",\"click\")"
+    },
+    {
+      "kind": "padded_at",
+      "payload": " @SUM(A1:A2)"
+    }
+  ],
+  "benign_negative_controls": [
+    "#1048291",
+    "MCC-9012345",
+    "100AA1-ZZ9X0",
+    "200BB2-YY8W1",
+    "G9000000000000001234",
+    "DROP-9001",
+    "2026-12-30",
+    "555-0142",
+    "555-010-1234",
+    "alex.privacy@example.com",
+    "Portal ticket 9876543210 confirmed within 24h.",
+    "Opt-out form completed without CAPTCHA issues."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "description": "Zero-PII synthetic household fixtures for data-broker-kit testing (RFC 2606 @example.com emails and fictional 555-01xx phone numbers only).",
+    "contains_real_pii": false
+  },
+  "households": {
+    "alex_ca": {
+      "handle": "alex_ca",
+      "subject_type": "self",
+      "state_code": "CA",
+      "cadence_days": 90,
+      "expected_tier": "ca_portal_and_broad",
+      "expected_sla_days": 45,
+      "sample_phone": "555-0101",
+      "subject": {
+        "full_name": "Alex Rivera",
+        "city": "Sacramento",
+        "contact_alias": "alex.privacy@example.com"
+      }
+    },
+    "pat_nv": {
+      "handle": "pat_nv",
+      "subject_type": "self",
+      "state_code": "NV",
+      "cadence_days": 60,
+      "expected_tier": "opt_out_of_sale_only",
+      "expected_sla_days": 60,
+      "sample_phone": "555-0102",
+      "subject": {
+        "full_name": "Pat Kim",
+        "city": "Reno",
+        "contact_alias": "pat.privacy@example.com"
+      }
+    },
+    "sam_oh": {
+      "handle": "sam_oh",
+      "subject_type": "self",
+      "state_code": "OH",
+      "cadence_days": 90,
+      "expected_tier": "voluntary_only",
+      "expected_sla_days": null,
+      "sample_phone": "555-0103",
+      "subject": {
+        "full_name": "Sam Taylor",
+        "city": "Columbus",
+        "contact_alias": "sam.privacy@example.com"
+      }
+    },
+    "dad_tx": {
+      "handle": "dad_tx",
+      "subject_type": "assisted_adult",
+      "assisted_mode": "co_present",
+      "assisted_modes": [
+        "co_present",
+        "remote_txt"
+      ],
+      "state_code": "TX",
+      "cadence_days": 90,
+      "expected_tier": "voluntary_only",
+      "expected_sla_days": null,
+      "sample_phone": "555-0104",
+      "subject": {
+        "full_name": "Robert Rivera",
+        "city": "Austin",
+        "contact_alias": "robert.privacy@example.com"
+      }
+    },
+    "kid_ca": {
+      "handle": "kid_ca",
+      "subject_type": "minor",
+      "minor_age_band": "under_13",
+      "next_minor_age_band": "16_to_17",
+      "band_review_month": "2027-01",
+      "state_code": "CA",
+      "cadence_days": 90,
+      "expected_tier": "ca_portal_and_broad",
+      "expected_sla_days": 45,
+      "sample_phone": "555-0105",
+      "subject": {
+        "guardian_name": "Jordan Rivera",
+        "guardian_contact_email": "jordan.guardian@example.com",
+        "city": "San Diego"
+      }
+    },
+    "jose_ia": {
+      "handle": "jose_ia",
+      "subject_type": "self",
+      "state_code": "IA",
+      "cadence_days": 90,
+      "expected_tier": "opt_out_of_sale_only",
+      "expected_sla_days": 90,
+      "sample_phone": "555-0106",
+      "subject": {
+        "full_name": "José Núñez",
+        "city": "Des Moines",
+        "contact_alias": "jose.privacy@example.com"
+      }
+    }
+  }
+}

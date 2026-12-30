@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python-version: "3.10"
+          - os: ubuntu-latest
+            python-version: "3.12"
+          - os: ubuntu-latest
+            python-version: "3.14"
+          - os: macos-latest
+            python-version: "3.9"
+          - os: macos-latest
+            python-version: "3.12"
+          - os: windows-latest
+            python-version: "3.9"
+          - os: windows-latest
+            python-version: "3.12"
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Check CLI version
+        run: python data_broker_kit.py --version
+
+      - name: Run deterministic unit test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify SKILL.md byte parity and Antigravity plugin manifest
+        shell: python
+        run: |
+          import json, pathlib, sys
+          paths = [
+              pathlib.Path(".agents/skills/data-broker-kit/SKILL.md"),
+              pathlib.Path(".claude/skills/data-broker-kit/SKILL.md"),
+              pathlib.Path("plugins/data-broker-kit/skills/data-broker-kit/SKILL.md"),
+          ]
+          for p in paths:
+              if not p.is_file():
+                  sys.exit(f"Missing SKILL.md file: {p}")
+          base = paths[0].read_bytes()
+          for p in paths[1:]:
+              if p.read_bytes() != base:
+                  sys.exit(f"SKILL.md byte parity check failed: {p}")
+          plugin_dir = pathlib.Path("plugins/data-broker-kit")
+          manifest = json.loads((plugin_dir / "plugin.json").read_text(encoding="utf-8"))
+          for key in ("name", "displayName", "version", "description", "logo", "suggestedPrompts"):
+              if not manifest.get(key):
+                  sys.exit(f"Missing plugin.json key: {key}")
+          logo = manifest["logo"]
+          if not (plugin_dir / logo).is_file():
+              sys.exit(f"Missing plugin logo: {logo}")
+          if not (plugin_dir / "rules/AGENTS.md").is_file():
+              sys.exit("Missing plugins/data-broker-kit/rules/AGENTS.md")
+          skill_roots = (
+              plugin_dir / "skills/data-broker-kit",
+              pathlib.Path(".agents/skills/data-broker-kit"),
+              pathlib.Path(".claude/skills/data-broker-kit"),
+          )
+          mirrors = (
+              ("data_broker_kit.py", "scripts/data_broker_kit.py"),
+              ("data/brokers.bundled.json", "scripts/data/brokers.bundled.json"),
+              ("data/jurisdictions.json", "scripts/data/jurisdictions.json"),
+              ("templates/checklist.html.tmpl", "scripts/templates/checklist.html.tmpl"),
+              ("templates/packet.txt.tmpl", "scripts/templates/packet.txt.tmpl"),
+              ("docs/security-hardening-guide.md", "references/security-hardening-guide.md"),
+              ("host-configs/verify-isolation.md", "references/verify-isolation.md"),
+          )
+          for skill_dir in skill_roots:
+              for src, rel_dst in mirrors:
+                  dst = skill_dir / rel_dst
+                  if not dst.is_file() or pathlib.Path(src).read_bytes() != dst.read_bytes():
+                      sys.exit(f"Bundled skill parity check failed: {src} vs {dst}")
+          print("3-way self-contained skill + plugin bundle parity verified:", len(base), "bytes")

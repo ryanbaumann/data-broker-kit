@@ -1,0 +1,27 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Secrets and keys
+.env
+.env.*
+*.pem
+*.key
+
+# Defensive local vault and PII output patterns
+*.db
+*.db-wal
+*.db-shm
+subject.json
+checklist.html
+packet.txt
+reminder.ics
+vaults/
+exports/
+scratch/
